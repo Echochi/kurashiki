@@ -1,2 +1,23 @@
 data/*
 research/*
+
+# Generated outputs (multi-GB image renders, aligned frames)
+output/
+output_v2/
+
+# Model checkpoints
+checkpoints/
+**/checkpoints/
+
+# Video and large binaries
+*.mp4
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
